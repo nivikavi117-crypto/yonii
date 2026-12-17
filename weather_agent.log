@@ -1,0 +1,9 @@
+2026-12-16 15:03:11,551 INFO Fetching weather from Open-Meteo
+2026-12-16 15:03:12,790 INFO Asking Groq for travel advice
+2026-12-16 15:03:13,563 INFO LLM step failed, using fallback: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/models
+2026-12-16 15:03:28,633 INFO Send attempt 1 failed: Connection unexpectedly closed
+2026-12-16 15:03:34,998 INFO Send attempt 2 failed: Connection unexpectedly closed
+2026-12-16 15:03:41,376 INFO Error: Connection unexpectedly closed
+2026-12-16 22:53:52,892 INFO Fetching weather from Open-Meteo
+2026-12-16 22:53:54,036 INFO Asking Groq for travel advice
+2026-12-16 22:53:54,776 INFO LLM step failed, using fallback: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/models
